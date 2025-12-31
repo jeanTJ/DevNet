@@ -1,1 +1,2 @@
 I begin to understand git!
+This is a second line
